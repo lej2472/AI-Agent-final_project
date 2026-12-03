@@ -1,0 +1,5 @@
+{
+  "A01":{"status":"submitted","submitted_at":"2026-12-01T18:45:00+09:00","filename":"report_a01.pdf"},
+  "A02":{"status":"not_submitted","submitted_at":null,"filename":null},
+  "A03":{"status":"not_submitted","submitted_at":null,"filename":null}
+}
