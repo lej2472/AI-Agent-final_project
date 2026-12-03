@@ -6,7 +6,10 @@
 
 Python 3.12에서 검증했습니다.
 
+PowerShell에서 저장소의 최상위 폴더를 연 뒤 아래 명령을 실행합니다. 설치 이후의 실행 명령도 같은 `소스코드` 폴더에서 실행합니다.
+
 ```powershell
+cd "소스코드"
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -X utf8 project.py --case neutral
